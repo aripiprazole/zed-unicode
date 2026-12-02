@@ -9,6 +9,7 @@ repository = "https://github.com/aripiprazole/zed-unicode"
 [language_servers.unicode]
 name = "unicode"
 languages = [
+  "Agda",
   "AsciiDoc",
   "Astro",
   "Bash",
@@ -41,6 +42,7 @@ languages = [
   "JSONC",
   "Julia",
   "Kotlin",
+  "Lean 4",
   "Lua",
   "Markdown",
   "Nim",
